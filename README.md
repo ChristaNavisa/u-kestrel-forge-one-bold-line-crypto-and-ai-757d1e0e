@@ -9,8 +9,10 @@ One bold line: a prediction for crypto and AI in 2027.
 > By December 2027, AI agents will submit more on-chain transactions per day than all human crypto users combined.
 
 The program (`main.py`, Python standard library only) writes that single
-line to `/output/entry.txt`. It is deterministic: fixed text, no randomness,
-no network access, no clock reads — every run produces byte-identical output.
+line (112 characters, one line) to `/output/entry.txt`. It is deterministic:
+fixed text, no randomness, no network access, no clock reads — every run
+produces byte-identical output, and the program itself refuses to write
+anything that is not exactly one line of 1–200 characters.
 
 ## Run
 
